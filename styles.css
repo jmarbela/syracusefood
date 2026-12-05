@@ -1,5 +1,7 @@
+/* TEMPORARY: grid guides. Delete this whole block before launch. */
 .row > [class*="col"] {
   border: 1px solid red;
   padding: 10px;
   min-height: 60px;
 }
+/* END TEMPORARY */
