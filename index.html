@@ -13,36 +13,35 @@
     
 <!-- R1: header (1 column) -->
     <div class="row">
-      <div class="col-12">R1: title and nav</div>
-    </div>
+      <div class="col-12">
 
-<!-- R2: 1 column on mobile, 2 on desktop -->
-    <div class="row">
-      <div class="col-12 col-md-6">R2: headline and text</div>
-      <div class="col-12 col-md-6">R2: visual 1</div>
-    </div>
+        <nav class="navbar navbar-expand-md px-0">
+          <div class="w-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <a class="navbar-brand" href="#">TITLE GOES HERE</a>
+              <button class="navbar-toggler" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#mainNav"
+                  aria-controls="mainNav" aria-expanded="false"
+                  aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
 
-<!-- R3: 1 column everywhere -->
-    <div class="row">
-      <div class="col-12">R3: text</div>
-    </div>
-    <div class="row">
-      <div class="col-12">R3: visual 2 (map)</div>
-    </div>
-    <div class="row">
-      <div class="col-12">R3: text</div>
-    </div>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">HOME</a></li>
+            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 1</a></li>
+            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 2</a></li>
+            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 3</a></li>
+            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 4</a></li>
+          </ul>
+        </div>
+        
+       </div>
+    </nav>
 
-<!-- R4: 1 column on mobile, 2 on desktop -->
-    <div class="row">
-      <div class="col-12 col-md-5">
-        <div>R4: visual 3</div>
-        <div>R4: visual 3</div>
-      </div>
-      <div class="col-12 col-md-7">R4: text</div>
-    </div>
-
-    </div>
+  </div>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
