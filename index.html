@@ -40,44 +40,68 @@
       <div class="col-12 col-md-6">
 <div class="flourish-embed flourish-chart" data-src="visualisation/31158564"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31158564/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31158564"><a href="https://public.flourish.studio/visualisation/31158564/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31158564/visualisation.json?ref=embed-script</a></div>    </div>
 
-    <!-- R3: 1 column everywhere -->
-    <div class="row">
-      <div class="col-12">R3: text</div>
+    
+<!-- R3: Text -->
+<div class="row">
+  <div class="col-12">
+    R3: text
+  </div>
+</div>
+
+<!-- R3: Map + Legend -->
+<div class="row align-items-start">
+
+  <!-- MAP: 9 columns on desktop, full width on mobile -->
+  <div class="col-12 col-md-9">
+    <div class="flourish-embed flourish-map"
+         data-src="visualisation/31167860">
+      <script src="https://public.flourish.studio/resources/embed.js"></script>
+      <noscript>
+        <img
+          src="https://public.flourish.studio/visualisation/31167860/thumbnail"
+          width="100%"
+          alt="Map of Syracuse food establishments with the highest violation counts"
+        />
+      </noscript>
     </div>
-    <div class="row">
-      <div class="col-12">R3: visual 2 (map)</div>
-      
-<div class="map-legend">
-  <div class="legend-title">Weighted Violation Score</div>
-
-  <div class="legend-item">
-    <span class="legend-dot" style="background:#f2c43a;"></span>
-    <span class="legend-range">6–9 points</span>
-    <span class="legend-label">Lower score</span>
   </div>
 
-  <div class="legend-item">
-    <span class="legend-dot" style="background:#fa9a5a;"></span>
-    <span class="legend-range">10–13 points</span>
-    <span class="legend-label">Moderate score</span>
+  <!-- LEGEND: 3 columns on desktop, full width below map on mobile -->
+  <div class="col-12 col-md-3">
+    <div class="map-legend">
+      <div class="legend-title">Weighted Violation Score</div>
+
+      <div class="legend-item">
+        <span class="legend-dot" style="background:#f2c43a;"></span>
+        <span class="legend-range">6–9 points</span>
+        <span class="legend-label">Lower score</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-dot" style="background:#fa9a5a;"></span>
+        <span class="legend-range">10–13 points</span>
+        <span class="legend-label">Moderate score</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-dot" style="background:#ff7895;"></span>
+        <span class="legend-range">14–17 points</span>
+        <span class="legend-label">Elevated score</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-dot" style="background:#de5d5d;"></span>
+        <span class="legend-range">18+ points</span>
+        <span class="legend-label">Highest score</span>
+      </div>
+
+      <div class="legend-note">
+        Critical violations are weighted 3 points;
+        noncritical violations are weighted 1 point.
+      </div>
+    </div>
   </div>
 
-  <div class="legend-item">
-    <span class="legend-dot" style="background:#ff7895;"></span>
-    <span class="legend-range">14–17 points</span>
-    <span class="legend-label">Elevated score</span>
-  </div>
-
-  <div class="legend-item">
-    <span class="legend-dot" style="background:#de5d5d;"></span>
-    <span class="legend-range">18+ points</span>
-    <span class="legend-label">Highest score</span>
-  </div>
-
-  <div class="legend-note">
-    Critical violations are weighted 3 points;
-    noncritical violations are weighted 1 point.
-  </div>
 </div>
 
 <style>
@@ -86,7 +110,8 @@
   padding: 16px 18px;
   border-radius: 8px;
   border: 1px solid #e1e1e1;
-  width: 260px;
+  width: 100%;
+  box-sizing: border-box;
   font-family: Arial, sans-serif;
   color: #333333;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
@@ -133,10 +158,6 @@
   color: #777777;
 }
 </style>
-
-<div class="flourish-embed flourish-map" data-src="visualisation/31167860"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31167860/thumbnail" width="100%" alt="map visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31167860"><a href="https://public.flourish.studio/visualisation/31167860/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31167860/visualisation.json?ref=embed-script</a></div><div class="map-legend">
-</div>
- </div>
 
 </body>
 </html>
