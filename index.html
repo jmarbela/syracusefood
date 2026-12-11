@@ -1,76 +1,118 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grid</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe Template</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
-<body> 
+<body>
 
-  <div class="container">
-    <!-- R1: header (1 column) -->
-        <nav class="navbar navbar-expand-md px-0">
-          <div class="w-100">
-            <div class="d-flex justify-content-between align-items-center">
-              <a class="navbar-brand" href="#">FOOD INSPECTION DATA</a>
-              <button class="navbar-toggler" type="button"
-                  data-bs-toggle="collapse" data-bs-target="#mainNav"
-                  aria-controls="mainNav" aria-expanded="false"
-                  aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-        </div>
+  <!-- Main Page Container (Handles outer margins across screen sizes) -->
+  <div class="container my-4 page-wrapper">
 
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav">
-            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">HOME</a></li>
-            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 1</a></li>
-            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 2</a></li>
-            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 3</a></li>
-            <li class="nav-item me-md-3"><a class="nav-link px-0" href="#">SECTION 4</a></li>
-          </ul>
-        </div>
+    <!-- R1: Header & Navigation -->
+    <header class="row wireframe-header mb-4">
+      <div class="col-12">
+        <nav class="navbar navbar-expand-md py-3 px-2">
+          <div class="container-fluid px-0 d-flex flex-md-column align-items-md-start">
+            
+            <!-- Top Row on Mobile (Title + Hamburger) / Top Line on Desktop -->
+            <div class="d-flex justify-content-between align-items-center w-100">
+              <a class="navbar-brand fw-bold m-0" href="#">TITLE GOES HERE</a>
+              
+              <!-- Mobile Hamburger Button -->
+              <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+            </div>
 
-  <div class="container">
-    <!-- R2: 1 column on mobile, 2 on desktop -->
-    <div class="row">
-      <div class="col-12 col-md-6">R2: headline and text</div>
-      <div class="col-12 col-md-6">
-        <div class="flourish-embed flourish-chart" data-src="visualisation/31158564"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31158564/thumbnail" width="100%" alt="chart visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31158564"><a href="https://public.flourish.studio/visualisation/31158564/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31158564/visualisation.json?ref=embed-script</a></div>
-    </div>
+            <!-- Navigation Links (Horizontal on Desktop, Dropdown on Mobile) -->
+            <div class="collapse navbar-collapse w-100 mt-2 mt-md-1" id="mainNav">
+              <ul class="navbar-nav flex-row flex-wrap gap-2 small">
+                <li class="nav-item"><a class="nav-link p-0" href="#">HOME</a></li>
+                <li class="nav-item text-muted d-none d-md-inline">|</li>
+                <li class="nav-item"><a class="nav-link p-0" href="#">SECTION 1</a></li>
+                <li class="nav-item text-muted d-none d-md-inline">|</li>
+                <li class="nav-item"><a class="nav-link p-0" href="#">SECTION 2</a></li>
+                <li class="nav-item text-muted d-none d-md-inline">|</li>
+                <li class="nav-item"><a class="nav-link p-0" href="#">SECTION 3</a></li>
+                <li class="nav-item text-muted d-none d-md-inline">|</li>
+                <li class="nav-item"><a class="nav-link p-0" href="#">SECTION 4</a></li>
+              </ul>
+            </div>
 
-   <div class="container">
-    <!-- R3: 1 column everywhere -->
-    <div class="row">
-      <div class="col-12">R3: visual 2 (map)</div>
-      <div class="flourish-embed flourish-map" data-src="visualisation/31167860"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31167860/thumbnail" width="100%" alt="map visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31167860"><a href="https://public.flourish.studio/visualisation/31167860/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31167860/visualisation.json?ref=embed-script</a></div>
-    </div>
-    <div class="row">
-      <div class="col-12">R3: text</div>
-    </div>
-
-    <!-- R4: 1 column on mobile, 2 on desktop -->
-    <div class="row">
-      <div class="col-12 col-md-5">
-        <div>R4: visual 3</div>
-        <div>R4: visual 3</div>
+          </div>
+        </nav>
       </div>
-      <div class="col-12 col-md-7">R4: text</div>
-    </div>
+    </header>
+
+    <!-- R2: Headline, Intro Text & Visual 1 -->
+    <section class="row g-4 mb-4 align-items-start">
+      <!-- C1: Headline + Intro Copy -->
+      <div class="col-12 col-md-6">
+        <h1 class="h4 fw-bold mb-3">Headline Goes Here</h1>
+        <div class="text-block">
+          <!-- Replace with your introductory paragraphs -->
+          <p>Input your lead paragraph here. On desktop screens, this text sits in the left column beside Visual 1. On mobile devices, this text stacks cleanly above Visual 1.</p>
+          <p class="mb-0">Add any secondary supporting text or sub-points here to complete the top section.</p>
+        </div>
+      </div>
+
+      <!-- C2: Visual 1 -->
+      <div class="col-12 col-md-6">
+        <div class="visual-placeholder visual-1">
+          <span>visual 1</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- R3: Full-Width Visual 2 & Body Copy -->
+    <section class="row mb-4">
+      <div class="col-12">
+        <!-- Full Width Visual 2 -->
+        <div class="visual-placeholder visual-2 mb-3">
+          <span>visual 2 (map)</span>
+        </div>
+
+        <!-- Full Width Text Block -->
+        <div class="text-block">
+          <!-- Replace with your full-width body paragraphs -->
+          <p>Input your full-width narrative text here. This section spans across both columns on desktop and remains full-width on mobile.</p>
+          <p class="mb-0">Add additional paragraphs, quotes, or data explanations directly below the map or main graphic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- R4: Stacked Visuals & Side Text (2-Column on Desktop, Stacked on Mobile) -->
+    <section class="row g-4">
+      <!-- C1: Stacked Visual 3 & Visual 4 -->
+      <div class="col-12 col-md-6 d-flex flex-column gap-4">
+        <div class="visual-placeholder visual-3">
+          <span>visual 3</span>
+        </div>
+        <div class="visual-placeholder visual-4">
+          <span>visual 4</span>
+        </div>
+      </div>
+
+      <!-- C2: Accompanying Text Block -->
+      <div class="col-12 col-md-6">
+        <div class="text-block h-100">
+          <!-- Replace with your right-column paragraphs -->
+          <p>Input the accompanying text for Visual 3 and Visual 4 here. On desktop, this column runs parallel to both stacked visuals on the left.</p>
+          <p>On mobile screens, this text automatically drops below Visual 4 so readers view the graphics before reading the conclusion.</p>
+          <p class="mb-0">Add your final closing thoughts or source notes here.</p>
+        </div>
+      </div>
+    </section>
 
   </div>
 
-</body>
-</html>
-
-       </div>
-    </nav>
-
-  </div>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Bootstrap 5 JS Bundle (Required for mobile hamburger menu) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
