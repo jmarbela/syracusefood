@@ -6,14 +6,21 @@
 }
 /* END TEMPORARY */
 
+/* Grid guides — remove before launch */
+.row > [class*="col"] {
+  border: 1px solid red;
+  padding: 10px;
+  min-height: 60px;
+}
+
 /* Flourish chart sizing */
 .flourish-embed.flourish-chart {
     width: 100% !important;
     height: 440px !important;
+    margin: 0;
 }
 
 .flourish-embed.flourish-chart iframe {
     width: 100% !important;
     height: 440px !important;
 }
-
