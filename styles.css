@@ -1,45 +1,7 @@
-
-/* TEMPORARY: Grid guides */
+/* TEMPORARY: grid guides. Delete this whole block before launch. */
 .row > [class*="col"] {
   border: 1px solid red;
   padding: 10px;
   min-height: 60px;
 }
-
-/* Flourish chart sizing */
-.flourish-embed {
-  width: 100%;
-  margin: 0;
-}
-
-.flourish-embed.flourish-chart {
-  width: 100%;
-  min-height: 0;
-}
-
-.flourish-embed.flourish-chart iframe {
-  width: 100% !important;
-  display: block;
-}
-
-/* Responsive map */
-@media (max-width: 767.98px) {
-  .map-frame {
-    aspect-ratio: 1 / 1;
-    position: relative;
-    width: 100%;
-    overflow: hidden;
-  }
-
-  .map-frame .flourish-embed {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-  }
-
-  .map-frame iframe {
-    width: 100% !important;
-    height: 100% !important;
-  }
-}
+/* END TEMPORARY */
