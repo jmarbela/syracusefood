@@ -7,15 +7,19 @@
 }
 
 /* Flourish chart sizing */
-.flourish-embed.flourish-chart {
-  width: 100% !important;
+.flourish-embed {
+  width: 100%;
   margin: 0;
-  min-height: 440px;
+}
+
+.flourish-embed.flourish-chart {
+  width: 100%;
+  min-height: 0;
 }
 
 .flourish-embed.flourish-chart iframe {
   width: 100% !important;
-  min-height: 440px;
+  display: block;
 }
 
 /* Responsive map */
