@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syracuse Restaurants and Health Inspections: What The Data Reveals</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Editorial & Data Journalism Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- Sticky Editorial Masthead with 5 Section Links -->
+  <header class="story-masthead sticky-top">
+    <nav class="navbar navbar-expand-md py-2 px-3 px-md-5">
+      <div class="container-fluid px-0 page-wrapper mx-auto">
+
+        <!-- Story Anchor / Title -->
+        <a class="navbar-brand masthead-brand m-0" href="#top">
+          <span class="brand-dot"></span>
+          <span>HOME</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="navbar-toggler masthead-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#storyNav" aria-controls="storyNav" aria-expanded="false" aria-label="Toggle section navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- 5 Article Sections -->
+        <div class="collapse navbar-collapse justify-content-md-end mt-2 mt-md-0" id="storyNav">
+          <ul class="navbar-nav masthead-links gap-1 gap-md-3">
+            <li class="nav-item">
+              <a class="nav-link masthead-link link-blue" href="#violations">
+                <span class="nav-num">01</span> Violations
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link masthead-link link-pink" href="#findings">
+                <span class="nav-num">02</span> Findings
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link masthead-link link-purple" href="#spotlight">
+                <span class="nav-num">03</span> Case Study
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link masthead-link link-orange" href="#context">
+                <span class="nav-num">04</span> Context
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link masthead-link link-blue" href="#map">
+                <span class="nav-num">05</span> Map
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Article Container -->
+  <main class="container-fluid px-3 px-md-5 my-5 page-wrapper">
+
+    <!-- Editorial Story Header & Lead -->
+    <section class="row mb-5">
+      <div class="col-12">
+        <header class="article-header pb-4 mb-4">
+          <span class="story-kicker">ONONDAGA COUNTY DATA INVESTIGATION</span>
+          <h1 class="article-title mt-2 mb-3">Syracuse Restaurants and Health Inspections: What The Data Reveals</h1>
+          <h2 class="article-byline mb-0">
+            <span class="byline-author">By Julia Arbelaez</span>
+            <span class="byline-divider">·</span>
+            <span class="byline-date">Published 12/13/26</span>
+          </h2>
+        </header>
+
+        <div class="text-block lead-block">
+          <p>Every time consumers eat out, they place their health and safety in the hands of the establishment preparing their food. Restaurants and other food service establishments have a responsibility to minimize health risks and ensure that customers can dine safely. Health inspection data offers one way to track whether these establishments are following food safety protocols.</p>
+          <p>Establishments in Syracuse, New York, are not required to display food inspection letter grades in their windows or on their doors, as restaurants do in New York City. Instead, under <a href="https://www.nysenate.gov/legislation/laws/PBH/1352-D" target="_blank" rel="noopener noreferrer" class="editorial-link">New York State Public Health Law 1352-D</a>, the Onondaga County Health Department must provide a link on its website to the state food inspection results. The <a href="https://health.data.ny.gov/Health/Onondaga-County-Restaurant-Inspections/tbxv-5tbd/about_data" target="_blank" rel="noopener noreferrer" class="editorial-link">Onondaga County Restaurant Inspections Dataset</a> provides information about violations identified during each establishment's most recent inspection included in the dataset.</p>
+          <p class="mb-0"><a href="https://falk.syracuse.edu/directory/kiernan-mary-1/" target="_blank" rel="noopener noreferrer" class="editorial-link">Mary Kiernan</a>, a professor of Nutrition and Food Studies at Syracuse University who specializes in the Culinary Arts, said she does not think the average person reads these health inspection reports. But perhaps it is something consumers should pay more attention to.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Critical vs. Noncritical Overview -->
+    <section class="row mb-5 story-section" id="violations">
+      <div class="col-12">
+        <div class="section-header mb-3">
+          <span class="section-eyebrow eyebrow-blue">01 · THE BIG PICTURE</span>
+          <h2 class="section-subtitle mb-0">Breaking Down the Violations: Critical vs. Noncritical</h2>
+        </div>
+
+        <div class="text-block mb-4">
+          <p class="mb-0">According to <a href="https://www.nycrestaurantgrades.com/blog/what-is-a-critical-violation" target="_blank" rel="noopener noreferrer" class="editorial-link">NYC Restaurant Grades</a>, critical violations are conditions that can contribute directly to foodborne illness. Noncritical violations, on the other hand, involve cleanliness and maintenance issues that pose a less immediate risk to public health. The chart compares the number of critical and noncritical violations recorded across Syracuse establishments during their most recent inspections included in the dataset.</p>
+        </div>
+
+        <!-- Chart 1 -->
+        <div class="chart-card chart-accent-blue mb-4">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/31158564"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31158564/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+        </div>
+
+        <div class="text-block">
+          <p>Of the 701 establishments included in the dataset, approximately 18% had at least one critical violation, while fewer than 3% had two or more. This means nearly 1 in 5 establishments had at least one violation that could contribute directly to foodborne illness. Noncritical violations were considerably more common. Nearly 65% of Syracuse establishments had at least one noncritical violation, and just under 42% had two or more.</p>
+          <p>Although noncritical violations pose a less immediate risk to public health, they should not be ignored. <a href="https://www.health.ny.gov/prevention/public_health_works/honor_roll/2019/m_drotar.htm" target="_blank" rel="noopener noreferrer" class="editorial-link">Melanie Drotar</a>, public health communications director for the Onondaga County Health Department, said noncritical violations can lead to more serious issues if left unresolved.</p>
+          <p class="mb-0">But these violation numbers only tell part of the story. Chart 1 shows how frequently these violations occur. However, just because a restaurant records a violation does not automatically mean it is unsafe to eat there. Looking more closely at the types of violations inspectors are finding may provide a better understanding of what is happening at these establishments.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Specific Violation Breakdown -->
+    <section class="row mb-5 story-section" id="findings">
+      <div class="col-12">
+        <div class="section-header mb-3">
+          <span class="section-eyebrow eyebrow-pink">02 · SPECIFIC INFRACTIONS</span>
+          <h2 class="section-subtitle mb-0">What Inspectors Are Finding</h2>
+        </div>
+
+        <div class="text-block mb-4">
+          <p>The Onondaga County Restaurant Inspections Dataset identifies the specific health code violations recorded during each establishment's most recent inspection. Chart 2 highlights the five most frequently recorded critical violations among Syracuse establishments. The most common critical violation was Item 2C, which refers to cooked or prepared foods being subject to cross-contamination from raw foods. When bacteria from raw animal products come into contact with ready-to-eat foods, consumers can become very sick. Roughly 4.1% of Syracuse establishments recorded Item 2C during their most recent inspection included in the dataset.</p>
+          <p>The second most frequently recorded violation was Item 4A, which refers to toxic chemicals being improperly labeled, stored or used in a way that could contaminate food. Consuming toxic chemicals can be life-threatening. Kiernan said that Item 4A involves a basic rule that all food service operators should know. "It doesn't take much and could actually kill someone," she said. Nearly 3.5% of Syracuse establishments recorded Item 4A during their most recent inspection included in the dataset.</p>
+          <p class="mb-0">Even though critical violations may account for a relatively small percentage of the findings, they can have serious and immediate consequences if left unaddressed.</p>
+        </div>
+
+        <!-- Chart 2 -->
+        <div class="chart-card chart-accent-pink mb-4">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/31216886"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31216886/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+        </div>
+
+        <div class="text-block mb-4">
+          <p class="mb-0">Chart 3 highlights the five most frequently recorded noncritical violations among Syracuse establishments. Item 11D, which refers to unclean non-food-contact equipment and surfaces, was by far the most frequent. Across the dataset, this violation was recorded 229 times, suggesting a possible trend of establishments struggling to maintain the cleanliness of floors, walls, ceilings, equipment exteriors and other surfaces.</p>
+        </div>
+
+        <!-- Chart 3 -->
+        <div class="chart-card chart-accent-orange mb-4">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/31223956"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31223956/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+        </div>
+
+        <div class="text-block">
+          <p>Kiernan noted a few particular violations she looks for when reading food inspection data. She identified incidents involving personal hygiene and rodents as major sources of food safety concerns. “If there were notations of rodents, I would pass on the dining experience,” she said. “It is not hard to clean properly to keep them out.”</p>
+          <p class="mb-0">However, it is also important for consumers to read the details of specific violations before forming an opinion about an establishment. As a reminder, health inspections only offer a snapshot of conditions at a particular moment. Even if an establishment has a number of different violations recorded during an inspection, Drotar said a variety of factors can contribute to them. Equipment failures, staff shortages and employee training issues can all lead to violations during a health inspection. Sometimes, multiple violations can stem from one underlying issue. To understand the full picture, consumers need to look beyond the numbers and examine the details.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Francesca's Cucina Spotlight -->
+    <section class="row mb-5 story-section" id="spotlight">
+      <div class="col-12">
+        <div class="section-header mb-3">
+          <span class="section-eyebrow eyebrow-purple">03 · CASE STUDY</span>
+          <h2 class="section-subtitle mb-0">A Closer Look: One Syracuse Restaurant's Inspection</h2>
+        </div>
+
+        <div class="text-block mb-4">
+          <p class="mb-0">To demonstrate what these findings can look like at a specific establishment, consider the example of Francesca's Cucina on North Salina Street. During its most recent inspection included in the dataset, on July 29, 2026, Francesca's recorded a total of 4 critical violations and 4 noncritical violations. However, when consumers look at food inspection data, it is important that they do not stop at the numbers. The details of the inspection matter.</p>
+        </div>
+
+        <!-- FRANCESCA'S CUCINA INSPECTION CAROUSEL -->
+        <div class="inspection-carousel" id="francescas-inspection">
+
+          <!-- HEADER -->
+          <div class="inspection-header">
+            <span class="inspection-label">RESTAURANT INSPECTION SPOTLIGHT</span>
+            <h2>Francesca's Cucina</h2>
+            <p>541 North Salina Street · Syracuse, NY 13208</p>
+            <p class="inspection-date">Most recent inspection in the dataset: July 29, 2026</p>
+          </div>
+
+          <!-- SLIDE 1: OVERVIEW -->
+          <section class="inspection-slide active" aria-label="Inspection overview">
+            <div class="inspection-slide-heading">
+              <span class="slide-number">01 / 04</span>
+              <h3>Inspection overview</h3>
+              <p>A breakdown of the violations recorded during the restaurant's most recent inspection.</p>
+            </div>
+
+            <div class="violation-totals">
+              <div class="total-box critical-total">
+                <span class="total-number">4</span>
+                <span class="total-label">Critical violations</span>
+              </div>
+
+              <div class="total-box noncritical-total">
+                <span class="total-number">4</span>
+                <span class="total-label">Noncritical violations</span>
+              </div>
+            </div>
+
+            <div class="total-summary">
+              <strong>8 total violations</strong>
+              <span>Recorded during the July 29, 2026 inspection.</span>
+            </div>
+          </section>
+
+          <!-- SLIDE 2: CRITICAL VIOLATIONS -->
+          <section class="inspection-slide" aria-label="Critical violations">
+            <div class="inspection-slide-heading">
+              <span class="slide-number">02 / 04</span>
+              <h3>Critical violations recorded</h3>
+              <p>Four critical violations were identified during the inspection.</p>
+            </div>
+
+            <div class="violation-section critical-section">
+              <div class="violation-item">
+                <span class="violation-code">ITEM 1C</span>
+                <p>Home-canned goods, or canned goods from an unapproved processor, found on premises.</p>
+              </div>
+
+              <div class="violation-item">
+                <span class="violation-code">ITEM 1F</span>
+                <p>Shellfish not from approved sources, improperly tagged or labeled, or tags not retained for 90 days.</p>
+              </div>
+
+              <div class="violation-item">
+                <span class="violation-code">ITEM 4A</span>
+                <p>Toxic chemicals are improperly labeled, stored or used so that contamination of food can occur.</p>
+              </div>
+
+              <div class="violation-item">
+                <span class="violation-code">ITEM 5E</span>
+                <p>Enough refrigerated storage equipment is not present, properly designed, maintained or operated so that all potentially hazardous foods are cooled properly and stored below 45°F as required.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 3: NONCRITICAL VIOLATIONS -->
+          <section class="inspection-slide" aria-label="Noncritical violations">
+            <div class="inspection-slide-heading">
+              <span class="slide-number">03 / 04</span>
+              <h3>Noncritical violations recorded</h3>
+              <p>Four noncritical violations were also identified during the inspection.</p>
+            </div>
+
+            <div class="violation-section noncritical-section">
+              <div class="violation-item">
+                <span class="violation-code">ITEM 8A</span>
+                <p>Food not protected during storage, preparation, display, transportation and service from potential sources of contamination. Examples include uncovered food, mislabeled food, food stored on the floor, missing or inadequate sneeze guards, and double-stacked food containers.</p>
+              </div>
+
+              <div class="violation-item">
+                <span class="violation-code">ITEM 8E</span>
+                <p>Accurate thermometers not available or used to evaluate refrigerated or heated storage temperatures.</p>
+              </div>
+
+              <div class="violation-item">
+                <span class="violation-code">ITEM 11A</span>
+                <p>Manual facilities inadequate, technique incorrect, or mechanical facilities not operated in accordance with manufacturer's instructions.</p>
+              </div>
+
+              <div class="violation-item">
+                <span class="violation-code">ITEM 16</span>
+                <p>Miscellaneous, economic violation, choking poster, training.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 4: INSPECTION COMMENTS -->
+          <section class="inspection-slide" aria-label="Inspection comments">
+            <div class="inspection-slide-heading">
+              <span class="slide-number">04 / 04</span>
+              <h3>Inspection comments</h3>
+              <p>Additional observations, reminders and notes included in the inspection report.</p>
+            </div>
+
+            <div class="comments-container">
+              <h4>At the time of inspection:</h4>
+              <ul class="inspection-comments-list">
+                <li>Metal stem/probe thermometer noted at facility.</li>
+                <li>All hot holding units operating properly to keep potentially hazardous foods at or above 140 degrees F.</li>
+                <li>ROP waiver paperwork sent to operator.</li>
+                <li><strong>Reminder:</strong> If any of the following occur, stop operations immediately and notify this office at 315-435-6607: loss of power; loss of running or hot water; sewage backup; flooding; fire; or discharge of a fire suppression system.</li>
+                <li>All complaints of possible food illness must be reported to this office within 24 hours. Obtain contact information from complainant.</li>
+                <li><strong>Reminder:</strong> Vacuum sealing, sous vide cooking, and other reduced oxygen packaging (ROP) methods are not allowed in a food service establishment unless you first get an approved waiver from our office. While these techniques can be useful, they may also let harmful bacteria grow if not done properly and with the right safety steps in place. If you have questions or want to learn more about how to meet the requirements to be able to prepare ROP items at your facility, please contact our office.</li>
+                <li>Please note this permit expires on January 31, 2027. Permit renewal paperwork will be mailed at the end of December.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- CAROUSEL CONTROLS -->
+          <div class="inspection-controls">
+            <button class="inspection-arrow" id="inspection-prev" type="button" aria-label="Previous slide" disabled>
+              &#8592; Previous
+            </button>
+
+            <div class="inspection-dots" aria-label="Choose a slide">
+              <button class="inspection-dot active" type="button" aria-label="Slide 1" aria-current="true"></button>
+              <button class="inspection-dot" type="button" aria-label="Slide 2"></button>
+              <button class="inspection-dot" type="button" aria-label="Slide 3"></button>
+              <button class="inspection-dot" type="button" aria-label="Slide 4"></button>
+            </div>
+
+            <button class="inspection-arrow" id="inspection-next" type="button" aria-label="Next slide">
+              Next &#8594;
+            </button>
+          </div>
+
+          <!-- SOURCE -->
+          <p class="inspection-source">
+            Source: Onondaga County Restaurant Inspections Dataset, New York State Health Data.
+          </p>
+
+        </div>
+
+        <div class="text-block mt-4">
+          <p>The inspector's comments show that the report is not just a list of what Francesca's has done wrong. The inspector noted that Francesca's had a food thermometer present in the restaurant and that its hot-holding units were working properly to keep potentially hazardous foods at or above 140 degrees Fahrenheit. Both observations highlight important food safety practices that help ensure food is held at safe temperatures before being served to customers.</p>
+          <p>The thermometer comment is also relevant to Item 8E, a noncritical violation that cited the lack of accurate thermometers being available or used to evaluate food storage temperatures. While the presence of a thermometer does not necessarily mean it was accurate or being used properly, it provides additional context about the equipment available at the time of inspection.</p>
+          <p class="mb-0">Overall, inspector comments can provide additional context about violations that may not be clear from the numbers and types of violations alone. However, there are still some things for consumers to consider that the data cannot fully capture.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Beyond the Dataset -->
+    <section class="row mb-5 story-section" id="context">
+      <div class="col-12">
+        <div class="section-header mb-3">
+          <span class="section-eyebrow eyebrow-orange">04 · REPORTING CONTEXT</span>
+          <h2 class="section-subtitle mb-0">What the Data Doesn't Show</h2>
+        </div>
+
+        <div class="text-block">
+          <p>The Onondaga County Restaurant Inspections Dataset can provide important insight into the frequency and nature of health violations across establishments in Onondaga County and Syracuse. However, the dataset does not tell consumers what happened after an inspection or whether the identified issues were resolved.</p>
+          <p>Drotar said that operators are required to correct all critical violations identified during an inspection immediately. Noncritical violations are often corrected during the inspection as well, although operators are not required to do so. She also said that the Health Department conducts follow-up visits and reinspections to ensure corrections are made. When necessary, the department can take further enforcement action, including fines, permit suspensions or closure orders. “Our office reserves the right to pursue enforcement actions, including fines, permit suspensions, or closure orders, when warranted,” Drotar said.</p>
+          <p>The dataset also leaves out another perspective: that of the establishments themselves. Hearing from restaurant operators about the inspection findings, how they responded and what may have contributed to the violations could provide a more complete picture for consumers making informed decisions about where to dine.</p>
+          <p class="mb-0">Kiernan said that because inspections capture conditions at just one moment, she would want to know what was happening at the establishment at the time. "If they had a lot of new staff or were understaffed, it doesn't take much for standard operations to show cracks," she said.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Conclusion & Map -->
+    <section class="row mb-5 story-section" id="map">
+      <div class="col-12">
+        <div class="section-header mb-3">
+          <span class="section-eyebrow eyebrow-blue">05 · INTERACTIVE MAP</span>
+          <h2 class="section-subtitle mb-0">Using the Data to Dine Smarter</h2>
+        </div>
+
+        <div class="text-block mb-4">
+          <p>Eating out inevitably involves placing a certain level of trust in the people preparing and handling our food. While food establishments are responsible for maintaining safe environments, violations can and do occur. Inspection records offer consumers an opportunity to look beyond a restaurant's appearance and better understand the health and safety concerns identified by inspectors.</p>
+          <p>Still, the dataset does not tell the complete story. Inspection records provide a snapshot of an establishment at the time of its most recent inspection, rather than a full picture of its everyday practices. Being aware of an establishment's previous issues does not mean avoiding restaurants altogether. Instead, it allows consumers to make more informed decisions about where they eat and the food they consume. It is up to the customers to be responsible for their food choices.</p>
+          <p>One final visualization offers another way to explore the data: a map showing the 50 Syracuse establishments with the highest weighted violation scores during their most recent inspections.</p>
+          <p>For this visualization, critical violations are assigned three points, while noncritical violations are assigned one point. This gives greater weight to violations that can pose a more immediate risk to public health.</p>
+          <p class="mb-0">The map provides an opportunity to take a closer look at these establishments. However, a higher score does not tell the complete story. Before drawing conclusions, it is worth exploring each establishment's individual inspection records, including the specific violations and inspectors' comments, to better understand what was found.</p>
+        </div>
+
+        <!-- Full Width Map -->
+        <div class="chart-card chart-accent-blue">
+          <div class="flourish-embed flourish-map" data-src="visualisation/31167860"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31167860/thumbnail" width="100%" alt="map visualization" /></noscript></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Carousel & Scroll-Spy Script -->
+  <script>
+  (function () {
+    // 1. Francesca's Cucina Carousel
+    const carousel = document.getElementById("francescas-inspection");
+    if (carousel) {
+      const slides = carousel.querySelectorAll(".inspection-slide");
+      const dots = carousel.querySelectorAll(".inspection-dot");
+      const previous = carousel.querySelector("#inspection-prev");
+      const next = carousel.querySelector("#inspection-next");
+
+      let currentSlide = 0;
+
+      function showSlide(index) {
+        currentSlide = index;
+        slides.forEach((slide, i) => {
+          slide.classList.toggle("active", i === currentSlide);
+        });
+        dots.forEach((dot, i) => {
+          dot.classList.toggle("active", i === currentSlide);
+          if (i === currentSlide) {
+            dot.setAttribute("aria-current", "true");
+          } else {
+            dot.removeAttribute("aria-current");
+          }
+        });
+        previous.disabled = currentSlide === 0;
+        next.disabled = currentSlide === slides.length - 1;
+      }
+
+      previous.addEventListener("click", function () {
+        if (currentSlide > 0) showSlide(currentSlide - 1);
+      });
+
+      next.addEventListener("click", function () {
+        if (currentSlide < slides.length - 1) showSlide(currentSlide + 1);
+      });
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener("click", function () {
+          showSlide(index);
+        });
+      });
+
+      showSlide(0);
+    }
+
+    // 2. Active Section Highlighting in Masthead + Auto-Collapse on Mobile Click
+    const navLinks = document.querySelectorAll(".masthead-link");
+    const sections = document.querySelectorAll(".story-section");
+    const navCollapse = document.getElementById("storyNav");
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        if (navCollapse && navCollapse.classList.contains("show")) {
+          const bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+          if (bsCollapse) bsCollapse.hide();
+        }
+      });
+    });
+
+    function updateActiveNav() {
+      let currentId = "";
+      sections.forEach((section) => {
+        const top = section.offsetTop - 120;
+        if (window.scrollY >= top) {
+          currentId = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${currentId}`);
+      });
+    }
+
+    window.addEventListener("scroll", updateActiveNav, { passive: true });
+    updateActiveNav();
+  })();
+  </script>
+</body>
+</html>
