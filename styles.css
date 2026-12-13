@@ -682,3 +682,88 @@ body {
     padding: 0 20px 18px;
   }
 }
+.story-legend {
+  max-width: 720px; /* Matches typical editorial article width */
+  margin: 2.5rem auto;
+  padding: 1.25rem 1.5rem;
+  background-color: #f8f9fa;
+  border-top: 2px solid #222222;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333333;
+}
+
+.legend-header {
+  margin-bottom: 1rem;
+}
+
+.legend-title {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #111111;
+}
+
+.legend-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555555;
+  line-height: 1.4;
+}
+
+.legend-items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.legend-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 3px; /* Aligns dot with the top line of text */
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12); /* Subtle border for lighter colors like yellow */
+}
+
+.legend-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.legend-range {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111111;
+  line-height: 1.2;
+}
+
+.legend-label {
+  font-size: 0.8rem;
+  color: #666666;
+  margin-top: 2px;
+}
+
+/* Responsive adjustments for tablets and mobile */
+@media (max-width: 640px) {
+  .legend-items {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .legend-items {
+    grid-template-columns: 1fr;
+  }
+}
