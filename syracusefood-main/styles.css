@@ -1,0 +1,684 @@
+/* =================================
+   EDITORIAL DESIGN TOKENS
+================================= */
+:root {
+  /* Core Palette */
+  --blue: #3873e0;
+  --blue-deep: #1e4fa8;
+  --light-blue: #69b9ff;
+  --purple: #b568d9;
+  --purple-deep: #853ba8;
+  --pink: #ff7895;
+  --pink-deep: #d63c5e;
+  --orange: #fa9a5a;
+  --orange-deep: #c9621e;
+  --yellow: #f2c43a;
+  --gray: #a7abaf;
+  --black: #000000;
+  --white: #ffffff;
+
+  /* Editorial Surfaces & Typography */
+  --bg-page: #fafbfe;
+  --ink-primary: #12151c;
+  --ink-secondary: #4a5260;
+  --border-subtle: rgba(167, 171, 175, 0.38);
+
+  /* Font Families */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* =================================
+   PAGE BASE & LAYOUT
+================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Optimal editorial reading measure */
+.page-wrapper {
+  max-width: 820px;
+}
+
+/* Prevents sticky masthead from covering section headers on jump-click */
+.story-section {
+  scroll-margin-top: 76px;
+}
+
+/* =================================
+   STICKY EDITORIAL MASTHEAD
+================================= */
+.story-masthead {
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--blue);
+  z-index: 1030;
+}
+
+.masthead-brand {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--purple));
+  display: inline-block;
+}
+
+.masthead-link {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-secondary) !important;
+  padding: 6px 4px !important;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.masthead-link .nav-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.7;
+  margin-right: 3px;
+}
+
+/* Semantic Hover & Scroll-Spy Active States */
+.link-blue:hover,
+.link-blue.active {
+  color: var(--blue-deep) !important;
+  border-bottom-color: var(--blue);
+}
+
+.link-pink:hover,
+.link-pink.active {
+  color: var(--pink-deep) !important;
+  border-bottom-color: var(--pink);
+}
+
+.link-purple:hover,
+.link-purple.active {
+  color: var(--purple-deep) !important;
+  border-bottom-color: var(--purple);
+}
+
+.link-orange:hover,
+.link-orange.active {
+  color: var(--orange-deep) !important;
+  border-bottom-color: var(--orange);
+}
+
+/* =================================
+   ARTICLE HEADER & BYLINE
+================================= */
+.article-header {
+  border-bottom: 2px solid var(--ink-primary);
+  position: relative;
+}
+
+.article-header::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 140px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--blue), var(--light-blue));
+}
+
+.story-kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue-deep);
+  background-color: rgba(56, 115, 224, 0.1);
+  border: 1px solid rgba(56, 115, 224, 0.25);
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.article-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+}
+
+.article-byline {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.byline-author {
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.byline-divider {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+/* =================================
+   SECTION HEADERS & SUBTITLES
+================================= */
+.section-header {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.eyebrow-blue {
+  color: var(--blue-deep);
+}
+
+.eyebrow-pink {
+  color: var(--pink-deep);
+}
+
+.eyebrow-orange {
+  color: var(--orange-deep);
+}
+
+.eyebrow-purple {
+  color: var(--purple-deep);
+}
+
+.section-subtitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
+}
+
+/* =================================
+   EDITORIAL BODY COPY & LINKS
+================================= */
+.text-block p {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--ink-primary);
+  margin-bottom: 1.25rem;
+}
+
+.lead-block p:first-child::first-letter {
+  font-family: var(--font-display);
+  font-size: 3.1rem;
+  font-weight: 700;
+  line-height: 0.85;
+  float: left;
+  margin-right: 10px;
+  margin-top: 4px;
+  color: var(--blue);
+}
+
+.editorial-link {
+  color: var(--blue-deep);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(56, 115, 224, 0.35);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.editorial-link:hover {
+  background-color: rgba(105, 185, 255, 0.22);
+  border-bottom-color: var(--blue);
+  color: var(--ink-primary);
+}
+
+/* =================================
+   DATA VISUALIZATION FRAMES
+================================= */
+.chart-card {
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 20px 22px;
+  box-shadow: 0 4px 20px rgba(18, 21, 28, 0.04);
+}
+
+.chart-accent-blue {
+  border-top: 4px solid var(--blue);
+}
+
+.chart-accent-pink {
+  border-top: 4px solid var(--pink);
+}
+
+.chart-accent-orange {
+  border-top: 4px solid var(--orange);
+}
+
+/* =================================
+   FRANCESCA'S CUCINA CAROUSEL
+================================= */
+#francescas-inspection {
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  box-shadow: 0 6px 24px rgba(18, 21, 28, 0.06);
+}
+
+/* HEADER */
+#francescas-inspection .inspection-header {
+  padding: 28px 32px 24px;
+  background: var(--blue);
+  border-top: 5px solid var(--light-blue);
+  color: var(--white);
+}
+
+#francescas-inspection .inspection-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+
+#francescas-inspection .inspection-header h2 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  margin: 0 0 7px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--white);
+}
+
+#francescas-inspection .inspection-header p {
+  font-size: 16px;
+  margin: 4px 0;
+  color: var(--white);
+}
+
+#francescas-inspection .inspection-header .inspection-date {
+  font-family: var(--font-mono);
+  margin-top: 13px;
+  font-size: 12.5px;
+  color: var(--white);
+  opacity: 0.92;
+}
+
+/* SLIDES */
+#francescas-inspection .inspection-slide {
+  display: none;
+  padding: 28px 32px;
+  min-height: 300px;
+  background: var(--white);
+}
+
+#francescas-inspection .inspection-slide.active {
+  display: block;
+}
+
+#francescas-inspection .inspection-slide-heading {
+  margin-bottom: 24px;
+}
+
+#francescas-inspection .slide-number {
+  display: block;
+  font-family: var(--font-mono);
+  color: var(--ink-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+#francescas-inspection .inspection-slide-heading h3 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  margin: 0 0 8px;
+  color: var(--ink-primary);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+#francescas-inspection .inspection-slide-heading p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+/* OVERVIEW TOTALS */
+#francescas-inspection .violation-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+#francescas-inspection .total-box {
+  padding: 25px 20px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+#francescas-inspection .critical-total {
+  background: rgba(255, 120, 149, 0.12);
+  border: 1px solid var(--pink);
+}
+
+#francescas-inspection .noncritical-total {
+  background: rgba(250, 154, 90, 0.12);
+  border: 1px solid var(--orange);
+}
+
+#francescas-inspection .total-number {
+  font-family: var(--font-display);
+  font-size: 50px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+#francescas-inspection .critical-total .total-number {
+  color: var(--pink-deep);
+}
+
+#francescas-inspection .noncritical-total .total-number {
+  color: var(--orange-deep);
+}
+
+#francescas-inspection .total-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+#francescas-inspection .total-summary {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: rgba(56, 115, 224, 0.08);
+  border-left: 4px solid var(--blue);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 16px;
+  color: var(--ink-primary);
+}
+
+#francescas-inspection .total-summary span {
+  color: var(--ink-secondary);
+  font-size: 14.5px;
+}
+
+/* VIOLATION SECTIONS */
+#francescas-inspection .violation-section {
+  margin-bottom: 20px;
+}
+
+#francescas-inspection .violation-item {
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--pink);
+  border-radius: 4px;
+}
+
+#francescas-inspection .noncritical-section .violation-item {
+  border-left-color: var(--orange);
+}
+
+#francescas-inspection .violation-code {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  color: var(--pink-deep);
+  background: rgba(255, 120, 149, 0.14);
+  padding: 4px 8px;
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+
+#francescas-inspection .noncritical-section .violation-code {
+  color: var(--orange-deep);
+  background: rgba(250, 154, 90, 0.15);
+}
+
+#francescas-inspection .violation-item p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ink-primary);
+}
+
+/* INSPECTION COMMENTS */
+#francescas-inspection .comments-container {
+  background: rgba(181, 104, 217, 0.07);
+  border: 1px solid var(--purple);
+  border-radius: 6px;
+  padding: 20px;
+  max-height: 470px;
+  overflow-y: auto;
+}
+
+#francescas-inspection .comments-container h4 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 15px;
+  color: var(--purple-deep);
+}
+
+#francescas-inspection .inspection-comments-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+#francescas-inspection .inspection-comments-list li {
+  font-size: 15.5px;
+  line-height: 1.75;
+  padding-left: 4px;
+  margin-bottom: 13px;
+  color: var(--ink-primary);
+}
+
+#francescas-inspection .inspection-comments-list li::marker {
+  color: var(--purple-deep);
+}
+
+#francescas-inspection .inspection-comments-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* CAROUSEL CONTROLS */
+#francescas-inspection .inspection-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 32px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--white);
+}
+
+#francescas-inspection .inspection-arrow {
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: var(--font-body);
+  transition: background-color 0.15s ease;
+}
+
+#francescas-inspection .inspection-arrow:hover:not(:disabled) {
+  background: var(--blue-deep);
+  color: var(--white);
+}
+
+#francescas-inspection .inspection-arrow:disabled {
+  background: var(--gray);
+  color: var(--white);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#francescas-inspection .inspection-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+#francescas-inspection .inspection-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  padding: 0;
+  border: none;
+  background: var(--gray);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+#francescas-inspection .inspection-dot.active {
+  background: var(--blue);
+  transform: scale(1.3);
+}
+
+/* SOURCE */
+#francescas-inspection .inspection-source {
+  font-family: var(--font-mono);
+  margin: 0;
+  padding: 0 32px 20px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+@media (max-width: 600px) {
+  .chart-card {
+    padding: 14px;
+  }
+
+  #francescas-inspection {
+    border-radius: 6px;
+  }
+
+  #francescas-inspection .inspection-header {
+    padding: 22px 20px;
+  }
+
+  #francescas-inspection .inspection-header h2 {
+    font-size: 26px;
+  }
+
+  #francescas-inspection .inspection-header p {
+    font-size: 15px;
+  }
+
+  #francescas-inspection .inspection-slide {
+    padding: 23px 20px;
+  }
+
+  #francescas-inspection .inspection-slide-heading h3 {
+    font-size: 22px;
+  }
+
+  #francescas-inspection .inspection-slide-heading p {
+    font-size: 15px;
+  }
+
+  #francescas-inspection .violation-totals {
+    gap: 10px;
+  }
+
+  #francescas-inspection .total-box {
+    padding: 20px 14px;
+  }
+
+  #francescas-inspection .total-number {
+    font-size: 40px;
+  }
+
+  #francescas-inspection .total-label {
+    font-size: 14px;
+  }
+
+  #francescas-inspection .violation-item {
+    padding: 13px;
+  }
+
+  #francescas-inspection .violation-item p,
+  #francescas-inspection .inspection-comments-list li {
+    font-size: 15px;
+  }
+
+  #francescas-inspection .comments-container {
+    padding: 16px;
+  }
+
+  #francescas-inspection .inspection-controls {
+    padding: 15px 18px;
+  }
+
+  #francescas-inspection .inspection-arrow {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  #francescas-inspection .inspection-source {
+    padding: 0 20px 18px;
+  }
+}
